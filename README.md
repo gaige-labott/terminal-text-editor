@@ -1,6 +1,6 @@
 # Terminal Text Editor
 
-A terminal based text editor written in C.  I started this project by following the Kilo text editor tutorial to learn more about C, memory management, and how text editors work.  After completing the turtorial, I continued working on the editor by adding several features of my own.
+A terminal-based text editor written in C.  I started this project by following the Kilo text editor tutorial to learn more about C, memory management, and how text editors work.  After completing the tutorial, I continued working on the editor by adding several features of my own.
 
 ## Screenshot
 
