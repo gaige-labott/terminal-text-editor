@@ -4,7 +4,7 @@ A terminal based text editor written in C.  I started this project by following 
 
 ## Screenshot
 
-![Terminal Text Editor] (screenshot.png)
+![Terminal Text Editor](screenshot.png)
 
 ## Features
 
